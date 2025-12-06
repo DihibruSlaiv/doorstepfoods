@@ -4,12 +4,13 @@ import Right from '../icons/Right';
 
 function Hero() {
     return (
-        <section className='grid grid-cols-2'>
+        <section className='hero mt-8'>
             <div className='py-16'>
-            <h1 className='text-4xl font-semibold'>
-                Everything is efficiently delivered to your doorstep
+            <h1 className='text-4xl font-semibold leading-normal'>
+                    Everything is efficiently delivered to your&nbsp;
+                    <span className='text-primary'>Doorstep</span>
             </h1>
-            <p className='my-4 text-gray-500'>
+            <p className='my-6 text-gray-500 text-sm'>
                 Doorstep Foods is your go-to platform for ordering delicious meals from your favorite local restaurants. Experience the convenience of having a wide variety of cuisines delivered right to your doorstep, all with just a few clicks.
                 </p>
 
