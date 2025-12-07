@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Menu from "@/components/layout/Menu";
+import Menu from "./Menu"
 import SectionHeaders from "./SectionHeaders";
 
 export default function HomeMenu() {
