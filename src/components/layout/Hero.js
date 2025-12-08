@@ -15,12 +15,12 @@ function Hero() {
                 </p>
 
                 <div className='flex gap-4 text-sm'>
-                <button className='flex uppercase  gap-2 text-white bg-primary px-4 py-2 rounded-full items-center'>
+                <button className='flex justify-center uppercase  gap-2 text-white bg-primary px-4 py-2 rounded-full items-center'>
                         Order Now
                         <Right/>
                 </button>
                 
-                <button className='flex gap-2 py-2 text-gray-600 font-semibold'>
+                <button className='flex gap-2 py-2 text-gray-600 font-semibold items-center'>
                         Learn More
                         <Right/>
                     </button>
